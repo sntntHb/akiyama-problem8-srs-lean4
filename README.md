@@ -1,5 +1,7 @@
 # FORM-20394: Complete Proof of Problem 8 (2D Shift Radix System Region)
 
+[![unsolved-science PR #4893](https://img.shields.io/badge/unsolved--science-PR%20%234893-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4893)
+
 ## Overview
 
 This directory contains a complete, machine-verified proof of **Problem 8** from Shigeki Akiyama's 2009 survey of open problems:
