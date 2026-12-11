@@ -1,0 +1,16 @@
+{
+  "title": "FORM-20394: Complete Proof of Problem 8 (2D Shift Radix System Region)",
+  "description": "Pure Lean 4 (Init-only) proof of Akiyama (2009) Problem 8 (FORM-20394): {(x, y) | 0 < 2x < y < x + 1} is a 2D shift radix system (SRS) finiteness region",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}

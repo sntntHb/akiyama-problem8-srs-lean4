@@ -1,6 +1,7 @@
 # FORM-20394: Complete Proof of Problem 8 (2D Shift Radix System Region)
 
 [![unsolved-science PR #4893](https://img.shields.io/badge/unsolved--science-PR%20%234893-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4893)
+[![Verify Lean 4](https://github.com/sntntHb/akiyama-problem8-srs-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/akiyama-problem8-srs-lean4/actions/workflows/verify.yml)
 
 ## Overview
 
